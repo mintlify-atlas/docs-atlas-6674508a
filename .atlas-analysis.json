@@ -1,0 +1,117 @@
+{
+  "projectType": "api-service",
+  "projectName": "Hevy HTTP MCP",
+  "projectDescription": "HTTP Model Context Protocol server for the Hevy workout tracker API",
+  "theme": "aspen",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/client-setup"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/architecture",
+              "development/error-handling"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/self-hosting",
+              "deployment/security"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Workouts",
+            "pages": [
+              "api-reference/workouts/overview",
+              "api-reference/workouts/get-workouts",
+              "api-reference/workouts/get-workout",
+              "api-reference/workouts/create-workout",
+              "api-reference/workouts/update-workout",
+              "api-reference/workouts/get-workout-count",
+              "api-reference/workouts/get-workout-events"
+            ]
+          },
+          {
+            "group": "Routines",
+            "pages": [
+              "api-reference/routines/overview",
+              "api-reference/routines/get-routines",
+              "api-reference/routines/get-routine-by-id",
+              "api-reference/routines/create-routine",
+              "api-reference/routines/update-routine"
+            ]
+          },
+          {
+            "group": "Exercise Templates",
+            "pages": [
+              "api-reference/templates/overview",
+              "api-reference/templates/get-exercise-templates",
+              "api-reference/templates/get-exercise-template"
+            ]
+          },
+          {
+            "group": "Routine Folders",
+            "pages": [
+              "api-reference/folders/overview",
+              "api-reference/folders/get-routine-folders",
+              "api-reference/folders/create-routine-folder",
+              "api-reference/folders/get-routine-folder"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "HTTP MCP server for Hevy workout tracker API",
+    "Full CRUD operations for workouts, routines, and folders",
+    "API key authentication for secure access",
+    "Built with Elysia and elysia-mcp",
+    "TypeScript with full type safety",
+    "Paginated API responses",
+    "Real-time workout event tracking"
+  ],
+  "publicApiSurface": [
+    "get-workouts",
+    "get-workout",
+    "create-workout",
+    "update-workout",
+    "get-workout-count",
+    "get-workout-events",
+    "get-routines",
+    "get-routine-by-id",
+    "create-routine",
+    "update-routine",
+    "get-exercise-templates",
+    "get-exercise-template",
+    "get-routine-folders",
+    "create-routine-folder",
+    "get-routine-folder"
+  ]
+}
